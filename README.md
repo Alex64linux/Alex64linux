@@ -11,10 +11,10 @@ Trying to become a better Homelabber.
 ![Intel](https://img.shields.io/badge/intel-%230068B5.svg?style=for-the-badge&logo=intel&logoColor=white) ![nVIDIA](https://img.shields.io/badge/nVIDIA-%2376B900.svg?style=for-the-badge&logo=nVIDIA&logoColor=white) ![Steam](https://img.shields.io/badge/steam-%23000000.svg?style=for-the-badge&logo=steam&logoColor=white) ![Xbox](https://img.shields.io/badge/Xbox-107C10?style=for-the-badge&logo=xbox&logoColor=white) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=Cloudflare&logoColor=white)
 
 # Skills:
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="64" height="64" alt="Python">&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/gnubash/FFFFFF" width="64" height="64" alt="Bash">&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" width="64" height="64" alt="C">
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="64" height="64" alt="Python">&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/gnubash/FFFFFF" width="64" height="64" alt="Bash">&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/xbox/107C10" width="64" height="64" alt="Xbox">
 
 # GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=Alex64linux&theme=dark&hide_border=true&include_all_commits=true&count_private=false)<br/>
+![](https://github-readme-stats.shion.dev/api?username=Alex64linux&theme=dark&hide_border=true&hide_rank=true&include_all_commits=true&count_private=false)<br/>
 ![](https://streak-stats.demolab.com/?user=Alex64linux&theme=dark&hide_border=true)
 
 ---
