@@ -6,7 +6,7 @@ Trying to become a better Homelabber.
 [![TikTok](https://img.shields.io/badge/TikTok-%23000000.svg?logo=TikTok&logoColor=white)](https://www.tiktok.com/@alex.64.linux)
 [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white)](https://www.youtube.com/@Alex64Linux)
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://www.instagram.com/alex.64.linux/)
-![Discord](https://img.shields.io/badge/Discord-alex.64.linux-5865F2?style=flat)
+![Discord](https://img.shields.io/badge/Discord-alex--64--linux-5865F2.svg?logo=discord&logoColor=white)
 
 # Tech Stack:
 ![Intel](https://img.shields.io/badge/intel-%230068B5.svg?style=for-the-badge&logo=intel&logoColor=white) ![nVIDIA](https://img.shields.io/badge/nVIDIA-%2376B900.svg?style=for-the-badge&logo=nVIDIA&logoColor=white) ![Steam](https://img.shields.io/badge/steam-%23000000.svg?style=for-the-badge&logo=steam&logoColor=white) [![Xbox](https://img.shields.io/badge/Xbox-107C10?style=for-the-badge&logo=xbox&logoColor=white)](https://www.xbox.com/) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=Cloudflare&logoColor=white)
