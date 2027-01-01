@@ -1,6 +1,7 @@
 # About Me:
 I’m currently learning Python and Bash.<br>
 Trying to become a better Homelabber and Linux User.
+YO YO YOBALOBA
 
 ## Socials:
 [![TikTok](https://img.shields.io/badge/TikTok-%23000000.svg?logo=TikTok&logoColor=white)](https://www.tiktok.com/@alex.64.linux)
