@@ -1,5 +1,5 @@
 # About Me:
-I’m currently learning Python and Bash.<br>asd
+I’m currently learning Python and Bash.<br>
 Trying to become a better Homelabber and Linux User.
 
 ## Socials:
